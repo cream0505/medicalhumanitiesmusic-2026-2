@@ -22,9 +22,9 @@ At my funeral, I would like WOODZ’s ["Journey"](https://youtu.be/IGIhtI9TRwY?s
 
 ## My Questions
 
-1. Q1: From naming his daughter after a Beatles song to holding her beneath "Across the Universe" by the fence at night, what kind of relationship does a father record when he offers song before spoken words? `Week 11`
-2. Q2: Why do a medical diagnosis of a seven-year-old’s intellect and the standard of "proper parenting" classify Sam and Lucy’s love as a defect to be corrected, and whose ears draw the line between normal and abnormal? `Week 2`
-3. Q3: Between the courtroom that revoked custody and the wooden fence at night, how can we hear that what truly threatens a family is not individual disability but social prejudice and institutional barriers—and where does this meet the perspective of [an entry covering the same intertextual work mentioned in the text](./jung-jaehwan.md)? `Week 3`
+1. Q1: What relationship between Sam and Lucy does "Across the Universe" record, and could we still hear his approach as love without the melody? `Week 11`
+2. Q2: Why do medical diagnoses and parenting standards treat Sam and Lucy's love as a defect, and whose ears draw that boundary? `Week 2`
+3. Between the courtroom and the fence, how do we hear that institutions and prejudice—not disability—break the family, and where does this meet the perspective of [an entry covering the same intertextual work mentioned in the text](./jung-jaehwan.md)? `Week 3`
 
 Why these questions matter: Holding on to these questions makes visible how standards of normality erase a person’s own language, reframing disability not as a defect to overcome but as a passage for questioning institutional barriers through love and solidarity.
 
