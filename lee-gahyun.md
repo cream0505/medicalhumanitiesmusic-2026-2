@@ -28,7 +28,7 @@ For my funeral, I would like the piece [Taepyeongga(also known as ‘Iryado’)�
 
 1. Q1: When Jin-tae, who has savant syndrome and the ability to play the piano without reading sheet music, reproduces a piece after hearing someone else's performance just once, does that melody emerge from his own inner expression, or is it merely an imitation stamped out by borrowing another's playing? `Week 3`
 2. Q2: How does the process by which [Jin-tae, who cannot properly express himself through language,](./lee-jungsu.md) finally communicates with the world through piano keys connect to the concepts of "narrative recovery" or "art as a medium of healing" discussed in class? `Week 13`
-3. Q3: If we recognize someone's existence only through extraordinary talent or a specific medium like music instead of their clumsy everyday language, are we truly facing Jin-tae as a person, or merely consuming the music he plays? `Week 15`
+3. Q3: Had Jintae lacked even his exceptional talent for the piano, and had the gala concert never materialized, could we still have observed and listened to his clumsy everyday life and silence until the end—not as a deficit, but as an inherent life of his own? `Week 15`
 
 Why these questions matter: Holding on to these questions allows us to hear Jin-tae's performance not merely as a "miracle of savant syndrome" or a touching spectacle, but as Jin-tae's own urgent language willingly offered by someone who cannot explain himself in words to connect with the world. Furthermore, it moves us beyond only listening when someone displays extraordinary talent, guiding us toward a mature gaze that seeks to fully face their clumsy everyday life and silence.
 
@@ -55,6 +55,6 @@ Why these questions matter: Holding on to these questions allows us to hear Jin-
 
 1. Q1: 직접 악보를 읽지 않고 피아노를 연주하는 능력을 가진 서번트 증후군의 진태가, 남의 연주를 한 번 듣고 그대로 연주를 재현해 낼 때, 그 선율은 진태 자신의 내면에서 표현되어 나온 소리일까, 아니면 타인의 연주를 빌려 그대로 찍어낸 모방일까? `Week 3`
 2. Q2: [언어로 자신을 제대로 표현하지 못하는 진태](./lee-jungsu.md)가 피아노 건반을 통해 비로소 세상과 소통하는 과정은 수업에서 다룬 '서사의 회복'이나 '치유의 매체로서의 예술' 개념과 어떻게 연결되는 걸까? `Week 13`
-3. Q3: 우리가 타인의 서툰 언어 대신 화려한 재능이나 음악이라는 특정한 매체를 통해서만 그 존재를 인정한다면, 나는 진태라는 사람을 마주하고 있는 것인가, 아니면 그가 연주하는 음악만을 소비하고 있는 것인가? `Week 15`
+3. Q3: 우만약 진태에게 피아노라는 뛰어난 재능조차 없었고 갈라 콘서트 무대도 열리지 않았다면, 우리는 여전히 그의 서툰 일상과 침묵을 결핍이 아닌 고유한 삶으로 끝까지 바라보고 귀 기울일 수 있었을까? `Week 15`
 
 이 질문이 중요한 이유: 이 질문들은 진태의 연주를 단순한 '서번트 증후군의 기적'이나 감동적인 볼거리로 소비하지 않고, 말로 자신을 설명할 수 없는 존재가 세상과 연결되기 위해 기꺼이 건네는 진태만의 절실한 언어로 듣게 된다. 나아가 타인의 화려한 재능이 있을 때만 귀를 기울이는 태도에서 벗어나, 그의 서툰 일상과 침묵까지도 온전히 마주하려는 성숙한 시선으로 우리를 이끈다.
